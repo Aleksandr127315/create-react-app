@@ -2,6 +2,7 @@ import logo from './logo.svg';
 import './App.css';
 
 function App() {
+	const date = new Date().getFullYear()
   return (
     <div className="App">
       <header className="App-header">
@@ -17,6 +18,9 @@ function App() {
         >
           Learn React
         </a>
+		<footer>
+			{date} год.
+		</footer>
       </header>
     </div>
   );
